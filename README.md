@@ -1,5 +1,7 @@
-![Pranjal Kandwal — a golden morning sun above blue and green hills and a winding river](./assets/morning.svg)
+![Pranjal Kandwal — sunlit golden clouds beneath a blue sky](./assets/cloud-banner.svg)
 
-I'm a student interested in software and AI engineering. I'm especially curious about what makes AI agents reliable in everyday use.
+I’m a student exploring software and AI engineering, currently interested in what makes AI agents reliable.
 
 [LinkedIn](https://www.linkedin.com/in/pranjalkandwal/)
+
+<!-- Visual reference: https://www.avivashishta.com/ — supplied screenshot, with reel cards removed and occluded sky reconstructed. -->
