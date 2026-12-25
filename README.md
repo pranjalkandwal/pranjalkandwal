@@ -1,28 +1,22 @@
-<p align="center">
-  <img src="./assets/profile-header.svg" alt="Pranjal Kandwal — AI engineering, agentic systems, and software development" width="100%">
-</p>
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/hero-mobile.svg">
+  <img src="./assets/hero.svg" width="100%" alt="Pranjal Kandwal — student exploring AI engineering, agentic systems and software development.">
+</picture>
 
-## Hi, I'm Pranjal.
+I'm Pranjal, a student curious about what happens between a prompt and a working piece of software.
 
-I'm a student exploring how AI systems can solve real problems. I use this space to build, experiment, and share what I learn.
+I'm exploring how AI systems find information, use tools, and turn decisions into actions.
 
-### What I'm exploring
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/exploration-mobile.svg">
+  <img src="./assets/exploration.svg" width="100%" alt="What I'm exploring — information retrieval and evaluation in AI engineering, tool use and context in agentic systems, and building reliable software from individual components.">
+</picture>
 
-| Area | Focus |
-| :--- | :--- |
-| **AI engineering** | LLM-powered applications, retrieval and evaluation |
-| **Agentic systems** | Tool use, automation and the Model Context Protocol |
-| **Software development** | Building reliable applications with clear, usable interfaces |
-
-### Building in public
-
-I'm starting my GitHub portfolio with this profile. As I ship projects, I'll feature their source code, demos, and the engineering decisions behind them here.
-
-**My approach:** Build small → test it → document it → iterate.
-
----
+<picture>
+  <source media="(max-width: 600px)" srcset="./assets/signature-mobile.svg">
+  <img src="./assets/signature.svg" width="100%" alt="Learning in public. One question at a time.">
+</picture>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/pranjalkandwal/">LinkedIn</a> ·
-  <a href="https://github.com/pranjalkandwal?tab=repositories">Repositories</a>
+  <a href="https://www.linkedin.com/in/pranjalkandwal/"><strong>Connect with me on LinkedIn ↗</strong></a>
 </p>
