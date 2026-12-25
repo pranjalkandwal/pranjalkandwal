@@ -1,4 +1,4 @@
-![Pranjal Kandwal — sunlit golden clouds beneath a blue sky](./assets/cloud-banner.svg)
+![Pranjal Kandwal — sunlit golden clouds beneath a blue sky](./assets/cloud-banner-v2.svg)
 
 I’m a student exploring software and AI engineering, currently interested in what makes AI agents reliable.
 
