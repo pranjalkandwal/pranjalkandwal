@@ -1,16 +1,28 @@
-## Hi there 👋
+<p align="center">
+  <img src="./assets/profile-header.svg" alt="Pranjal Kandwal — AI engineering, agentic systems, and software development" width="100%">
+</p>
 
-<!--
-**pranjalkandwal/pranjalkandwal** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Hi, I'm Pranjal.
 
-Here are some ideas to get you started:
+I'm a student exploring how AI systems can solve real problems. I use this space to build, experiment, and share what I learn.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm exploring
+
+| Area | Focus |
+| :--- | :--- |
+| **AI engineering** | LLM-powered applications, retrieval and evaluation |
+| **Agentic systems** | Tool use, automation and the Model Context Protocol |
+| **Software development** | Building reliable applications with clear, usable interfaces |
+
+### Building in public
+
+I'm starting my GitHub portfolio with this profile. As I ship projects, I'll feature their source code, demos, and the engineering decisions behind them here.
+
+**My approach:** Build small → test it → document it → iterate.
+
+---
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/pranjalkandwal/">LinkedIn</a> ·
+  <a href="https://github.com/pranjalkandwal?tab=repositories">Repositories</a>
+</p>
